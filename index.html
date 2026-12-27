@@ -54,8 +54,11 @@
     font-family:Verdana,Geneva,sans-serif;
   }
   .desc{margin:0 0 14px}
-  .thumb{float:left; width:112px; height:112px; object-fit:cover; border-radius:10px; margin:2px 14px 10px 0}
-  audio{width:100%; margin:4px 0 10px; clear:both}
+  .ep-head{display:flex; gap:14px; align-items:flex-start}
+  .thumb{width:112px; height:112px; object-fit:cover; border-radius:10px; flex:none}
+  .ep-text{min-width:0}
+  @media (max-width:480px){ .thumb{width:84px; height:84px} }
+  audio{width:100%; margin:10px 0 10px}
   .dl{
     display:inline-block; color:var(--accent); text-decoration:none;
     font-family:Verdana,Geneva,sans-serif; font-size:.9rem; font-weight:700;
@@ -78,109 +81,145 @@
 
   <main>
     <article class="episode">
-      <img class="thumb" src="images/what-if-the-viking-settlement-in-america-had-survived-2026-12-21.webp" alt="Cover art: What If the Viking Settlement in America Had Survived?" loading="lazy">
-      <img class="thumb" src="images/what-if-the-library-of-alexandria-had-survived-2026-12-14.webp" alt="Cover art: What If the Library of Alexandria Had Survived?" loading="lazy">
-      <img class="thumb" src="images/what-if-the-carriers-were-at-pearl-harbor-2026-12-07.webp" alt="Cover art: What If the Carriers Were at Pearl Harbor?" loading="lazy">
-      <img class="thumb" src="images/what-if-the-ottomans-took-vienna-in-1683-2026-12-01.webp" alt="Cover art: What If the Ottomans Took Vienna in 1683?" loading="lazy">
-      <img class="thumb" src="images/what-if-the-printing-press-never-existed-2026-11-30.webp" alt="Cover art: What If the Printing Press Never Existed?" loading="lazy">
-      <img class="thumb" src="images/what-if-the-black-death-never-struck-2026-11-29.webp" alt="Cover art: What If the Black Death Never Struck?" loading="lazy">
-      <img class="thumb" src="images/what-if-napoleon-won-in-russia-2026-11-27.webp" alt="Cover art: What If Napoleon Won in Russia?" loading="lazy">
-      <img class="thumb" src="images/what-if-the-confederacy-won-at-gettysburg-2026-11-27.webp" alt="Cover art: What If the Confederacy Won at Gettysburg?" loading="lazy">
-      <img class="thumb" src="images/what-if-harold-won-at-hastings-2026-11-25.webp" alt="Cover art: What If Harold Won at Hastings?" loading="lazy">
-      <div class="ep-top">
+      <div class="ep-head">
+        <img class="thumb" src="images/what-if-harold-won-at-hastings-2026-11-25.webp" alt="Cover art: What If Harold Won at Hastings?" loading="lazy">
+        <div class="ep-text">
+          <div class="ep-top">
         <span class="ep-num">EPISODE 1</span>
         <h2>What If Harold Won at Hastings?</h2>
       </div>
-      <p class="meta">November 25, 2026 &middot; 6:38</p>
-      <p class="desc">Muse and Alex ask what changes if Harold Godwinson holds the ridge on October 14, 1066 &mdash; the language, the castles, the map of Europe.</p>
+          <p class="meta">November 25, 2026 &middot; 6:38</p>
+          <p class="desc">Muse and Alex ask what changes if Harold Godwinson holds the ridge on October 14, 1066 &mdash; the language, the castles, the map of Europe.</p>
+        </div>
+      </div>
       <audio controls preload="metadata" src="audio/what-if-harold-won-at-hastings-2026-11-25.mp3"></audio>
       <a class="dl" href="audio/what-if-harold-won-at-hastings-2026-11-25.mp3" download>Download MP3</a>
     </article>
 
     <article class="episode">
-      <div class="ep-top">
+      <div class="ep-head">
+        <img class="thumb" src="images/what-if-the-confederacy-won-at-gettysburg-2026-11-27.webp" alt="Cover art: What If the Confederacy Won at Gettysburg?" loading="lazy">
+        <div class="ep-text">
+          <div class="ep-top">
         <span class="ep-num">EPISODE 2</span>
         <h2>What If the Confederacy Won at Gettysburg?</h2>
       </div>
-      <p class="meta">November 27, 2026 &middot; 6:30</p>
-      <p class="desc">Muse and Alex ask what changes if Lee wins at Gettysburg in July 1863.</p>
+          <p class="meta">November 27, 2026 &middot; 6:30</p>
+          <p class="desc">Muse and Alex ask what changes if Lee wins at Gettysburg in July 1863.</p>
+        </div>
+      </div>
       <audio controls preload="metadata" src="audio/what-if-the-confederacy-won-at-gettysburg-2026-11-27.mp3"></audio>
       <a class="dl" href="audio/what-if-the-confederacy-won-at-gettysburg-2026-11-27.mp3" download>Download MP3</a>
     </article>
 
     <article class="episode">
-      <div class="ep-top">
+      <div class="ep-head">
+        <img class="thumb" src="images/what-if-napoleon-won-in-russia-2026-11-27.webp" alt="Cover art: What If Napoleon Won in Russia?" loading="lazy">
+        <div class="ep-text">
+          <div class="ep-top">
         <span class="ep-num">EPISODE 3</span>
         <h2>What If Napoleon Won in Russia?</h2>
       </div>
-      <p class="meta">November 27, 2026 &middot; 7:39</p>
-      <p class="desc">Muse and Alex ask what changes if Napoleon&rsquo;s 1812 invasion of Russia succeeds.</p>
+          <p class="meta">November 27, 2026 &middot; 7:39</p>
+          <p class="desc">Muse and Alex ask what changes if Napoleon&rsquo;s 1812 invasion of Russia succeeds.</p>
+        </div>
+      </div>
       <audio controls preload="metadata" src="audio/what-if-napoleon-won-in-russia-2026-11-27.mp3"></audio>
       <a class="dl" href="audio/what-if-napoleon-won-in-russia-2026-11-27.mp3" download>Download MP3</a>
     </article>
 
     <article class="episode">
-      <div class="ep-top">
+      <div class="ep-head">
+        <img class="thumb" src="images/what-if-the-black-death-never-struck-2026-11-29.webp" alt="Cover art: What If the Black Death Never Struck?" loading="lazy">
+        <div class="ep-text">
+          <div class="ep-top">
         <span class="ep-num">EPISODE 4</span>
         <h2>What If the Black Death Never Struck?</h2>
       </div>
-      <p class="meta">November 29, 2026 &middot; 5:57</p>
-      <p class="desc">Muse and Alex ask what Europe would look like if the plague ships never reached Messina in 1347.</p>
+          <p class="meta">November 29, 2026 &middot; 5:57</p>
+          <p class="desc">Muse and Alex ask what Europe would look like if the plague ships never reached Messina in 1347.</p>
+        </div>
+      </div>
       <audio controls preload="metadata" src="audio/what-if-the-black-death-never-struck-2026-11-29.mp3"></audio>
       <a class="dl" href="audio/what-if-the-black-death-never-struck-2026-11-29.mp3" download>Download MP3</a>
     </article>
 
     <article class="episode">
-      <div class="ep-top">
+      <div class="ep-head">
+        <img class="thumb" src="images/what-if-the-printing-press-never-existed-2026-11-30.webp" alt="Cover art: What If the Printing Press Never Existed?" loading="lazy">
+        <div class="ep-text">
+          <div class="ep-top">
         <span class="ep-num">EPISODE 5</span>
         <h2>What If the Printing Press Never Existed?</h2>
       </div>
-      <p class="meta">November 30, 2026 &middot; 7:08</p>
-      <p class="desc">Muse and Alex ask what Europe would look like if Gutenberg&rsquo;s press had never been built &mdash; no Reformation as we know it, no cheap books, no scientific revolution on schedule.</p>
+          <p class="meta">November 30, 2026 &middot; 7:08</p>
+          <p class="desc">Muse and Alex ask what Europe would look like if Gutenberg&rsquo;s press had never been built &mdash; no Reformation as we know it, no cheap books, no scientific revolution on schedule.</p>
+        </div>
+      </div>
       <audio controls preload="metadata" src="audio/what-if-the-printing-press-never-existed-2026-11-30.mp3"></audio>
       <a class="dl" href="audio/what-if-the-printing-press-never-existed-2026-11-30.mp3" download>Download MP3</a>
     </article>
 
     <article class="episode">
-      <div class="ep-top">
+      <div class="ep-head">
+        <img class="thumb" src="images/what-if-the-ottomans-took-vienna-in-1683-2026-12-01.webp" alt="Cover art: What If the Ottomans Took Vienna in 1683?" loading="lazy">
+        <div class="ep-text">
+          <div class="ep-top">
         <span class="ep-num">EPISODE 6</span>
         <h2>What If the Ottomans Took Vienna in 1683?</h2>
       </div>
-      <p class="meta">December 1, 2026 &middot; 6:41</p>
-      <p class="desc">Muse and Alex ask what happens if Vienna falls days before Sobieski&rsquo;s relief army arrives in September 1683.</p>
+          <p class="meta">December 1, 2026 &middot; 6:41</p>
+          <p class="desc">Muse and Alex ask what happens if Vienna falls days before Sobieski&rsquo;s relief army arrives in September 1683.</p>
+        </div>
+      </div>
       <audio controls preload="metadata" src="audio/what-if-the-ottomans-took-vienna-in-1683-2026-12-01.mp3"></audio>
       <a class="dl" href="audio/what-if-the-ottomans-took-vienna-in-1683-2026-12-01.mp3" download>Download MP3</a>
     </article>
 
     <article class="episode">
-      <div class="ep-top">
+      <div class="ep-head">
+        <img class="thumb" src="images/what-if-the-carriers-were-at-pearl-harbor-2026-12-07.webp" alt="Cover art: What If the Carriers Were at Pearl Harbor?" loading="lazy">
+        <div class="ep-text">
+          <div class="ep-top">
         <span class="ep-num">EPISODE 7</span>
         <h2>What If the Carriers Were at Pearl Harbor?</h2>
       </div>
-      <p class="meta">December 7, 2026 &middot; 8:25</p>
-      <p class="desc">Muse and Alex ask what changes if America&rsquo;s carriers are caught in port on December 7, 1941, and what happens if Japan never attacks at all.</p>
+          <p class="meta">December 7, 2026 &middot; 8:25</p>
+          <p class="desc">Muse and Alex ask what changes if America&rsquo;s carriers are caught in port on December 7, 1941, and what happens if Japan never attacks at all.</p>
+        </div>
+      </div>
       <audio controls preload="metadata" src="audio/what-if-the-carriers-were-at-pearl-harbor-2026-12-07.mp3"></audio>
       <a class="dl" href="audio/what-if-the-carriers-were-at-pearl-harbor-2026-12-07.mp3" download>Download MP3</a>
     </article>
 
     <article class="episode">
-      <div class="ep-top">
+      <div class="ep-head">
+        <img class="thumb" src="images/what-if-the-library-of-alexandria-had-survived-2026-12-14.webp" alt="Cover art: What If the Library of Alexandria Had Survived?" loading="lazy">
+        <div class="ep-text">
+          <div class="ep-top">
         <span class="ep-num">EPISODE 8</span>
         <h2>What If the Library of Alexandria Had Survived?</h2>
       </div>
-      <p class="meta">December 14, 2026 &middot; 8:29</p>
-      <p class="desc">Muse and Alex ask what survives, and what changes, if Alexandria&rsquo;s great library keeps its funding and its scribes instead of fading over centuries.</p>
+          <p class="meta">December 14, 2026 &middot; 8:29</p>
+          <p class="desc">Muse and Alex ask what survives, and what changes, if Alexandria&rsquo;s great library keeps its funding and its scribes instead of fading over centuries.</p>
+        </div>
+      </div>
       <audio controls preload="metadata" src="audio/what-if-the-library-of-alexandria-had-survived-2026-12-14.mp3"></audio>
       <a class="dl" href="audio/what-if-the-library-of-alexandria-had-survived-2026-12-14.mp3" download>Download MP3</a>
     </article>
 
     <article class="episode">
-      <div class="ep-top">
+      <div class="ep-head">
+        <img class="thumb" src="images/what-if-the-viking-settlement-in-america-had-survived-2026-12-21.webp" alt="Cover art: What If the Viking Settlement in America Had Survived?" loading="lazy">
+        <div class="ep-text">
+          <div class="ep-top">
         <span class="ep-num">EPISODE 9</span>
         <h2>What If the Viking Settlement in America Had Survived?</h2>
       </div>
-      <p class="meta">December 21, 2026 &middot; 8:14</p>
-      <p class="desc">Muse and Alex ask what changes if the Norse colony in Vinland holds on, five hundred years before Columbus.</p>
+          <p class="meta">December 21, 2026 &middot; 8:14</p>
+          <p class="desc">Muse and Alex ask what changes if the Norse colony in Vinland holds on, five hundred years before Columbus.</p>
+        </div>
+      </div>
       <audio controls preload="metadata" src="audio/what-if-the-viking-settlement-in-america-had-survived-2026-12-21.mp3"></audio>
       <a class="dl" href="audio/what-if-the-viking-settlement-in-america-had-survived-2026-12-21.mp3" download>Download MP3</a>
     </article>
